@@ -633,42 +633,48 @@ export const portfolioDataEN = {
         name: "Machine Learning with Python",
         date: "Dec 2025 · ~300h",
         category: "freeCodeCamp",
-        fileUrl: "/certifications/Mes certifications freeCodeCamp/Machine Learning with Python.pdf"
+        fileUrl: "/certifications/Mes certifications freeCodeCamp/Machine Learning with Python.pdf",
+        verifyUrl: "https://freecodecamp.org/certification/beriosarol/machine-learning-with-python-v7"
       },
       {
         issuer: "freeCodeCamp",
         name: "Python Developer",
         date: "Mar 2026 · ~300h",
         category: "freeCodeCamp",
-        fileUrl: "/certifications/Mes certifications freeCodeCamp/Python V9 Certification.pdf"
+        fileUrl: "/certifications/Mes certifications freeCodeCamp/Python V9 Certification.pdf",
+        verifyUrl: "https://freecodecamp.org/certification/beriosarol/python-v9"
       },
       {
         issuer: "freeCodeCamp",
         name: "Relational Database",
         date: "Dec 2025 · ~300h",
         category: "freeCodeCamp",
-        fileUrl: "/certifications/Mes certifications freeCodeCamp/Relational Database V9.pdf"
+        fileUrl: "/certifications/Mes certifications freeCodeCamp/Relational Database V9.pdf",
+        verifyUrl: "https://freecodecamp.org/certification/beriosarol/relational-databases-v9"
       },
       {
         issuer: "freeCodeCamp & Microsoft",
         name: "Foundational C# with Microsoft",
         date: "Sep 2025",
         category: "freeCodeCamp",
-        fileUrl: "/certifications/Mes certifications freeCodeCamp/Foundational C# with Microsoft.pdf"
+        fileUrl: "/certifications/Mes certifications freeCodeCamp/Foundational C# with Microsoft.pdf",
+        verifyUrl: "https://freecodecamp.org/certification/beriosarol/foundational-c-sharp-with-microsoft"
       },
       {
         issuer: "freeCodeCamp",
         name: "B1 English for Developers",
         date: "Jan 2026",
         category: "freeCodeCamp",
-        fileUrl: "/certifications/Mes certifications freeCodeCamp/B1 English for Developers.pdf"
+        fileUrl: "/certifications/Mes certifications freeCodeCamp/B1 English for Developers.pdf",
+        verifyUrl: "https://freecodecamp.org/certification/beriosarol/b1-english-for-developers"
       },
       {
         issuer: "Cisco Networking Academy",
         name: "JavaScript Essentials 1",
         date: "Apr 2026",
         category: "Cisco",
-        fileUrl: "/certifications/Mes certifications netacad/JavaScriptEssentials1Update20260418-31-fl5flw.pdf"
+        fileUrl: "/certifications/Mes certifications netacad/JavaScriptEssentials1Update20260418-31-fl5flw.pdf",
+        verifyUrl: "https://www.credly.com/badges/6e663a79-8273-4d45-8a9f-af0204229f2b"
       },
       {
         issuer: "Cisco & JS Institute",
