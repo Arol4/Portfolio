@@ -131,6 +131,7 @@ export const portfolioDataFR = {
     },
     categories: [
       {
+        id: "frontend",
         title: "Frontend & Langages",
         icon: "</>",
         items: [
@@ -145,6 +146,7 @@ export const portfolioDataFR = {
         ]
       },
       {
+        id: "devops",
         title: "DevOps, Workflows & Sécurité",
         icon: "⚙",
         items: [
@@ -157,6 +159,7 @@ export const portfolioDataFR = {
         ]
       },
       {
+        id: "databases",
         title: "Bases de données & Données",
         icon: "⛁",
         items: [
@@ -170,6 +173,7 @@ export const portfolioDataFR = {
         ]
       },
       {
+        id: "methodology",
         title: "Méthodologie & Soft Skills",
         icon: "◎",
         items: [
@@ -187,6 +191,7 @@ export const portfolioDataFR = {
     timeline: [
       {
         date: "Oct 2023 — Juin 2028",
+        id: "engineering-degree",
         title: "Ingénieur en Informatique",
         place: "Institut Supérieur de Management et d'Entrepreneuriat — Douala",
         desc: "Spécialisation Intelligence Artificielle · En cours",
@@ -195,6 +200,7 @@ export const portfolioDataFR = {
       },
       {
         date: "Juil — Sept 2026",
+        id: "bigdata-internship",
         title: "Stagiaire Ingénieur IA & Logiciel",
         place: "BIGDATA CENTER & AI SARLU — Beedi, Douala",
         desc: "Conception et mise en place d'un système de Recherche Documentaire Augmentée (RAG) sécurisé pour CAMRAIL : interface de chat React avec streaming et explicabilité, workflows n8n pour ingestion et recherche hybride (Qdrant + BM25), conteneurisation Docker Compose (5 microservices) et authentification Keycloak.",
@@ -203,6 +209,7 @@ export const portfolioDataFR = {
       },
       {
         date: "Juil — Août 2025",
+        id: "kaidou-internship",
         title: "Stagiaire Développeur",
         place: "Kaidou LAB SARL — Akwa, Douala",
         desc: "Création en autonomie d'une application web « explorateur de fichiers en ligne » avec Java, HTML, CSS et JavaScript. Livré en production.",
@@ -211,6 +218,7 @@ export const portfolioDataFR = {
       },
       {
         date: "2022 — 2023",
+        id: "baccalaureate-c",
         title: "Baccalauréat C",
         place: "Lycée de Makepe — Douala",
         desc: "Mention Bien",
@@ -219,6 +227,7 @@ export const portfolioDataFR = {
       },
       {
         date: "2021 — 2022",
+        id: "probatoire-c",
         title: "Probatoire C",
         place: "Lycée de Makepe — Douala",
         desc: "Mention Très Bien",
@@ -244,42 +253,48 @@ export const portfolioDataFR = {
         name: "Machine Learning with Python",
         date: "Déc 2025 · ~300h",
         category: "freeCodeCamp",
-        fileUrl: "/certifications/Mes certifications freeCodeCamp/Machine Learning with Python.pdf"
+        fileUrl: "/certifications/Mes certifications freeCodeCamp/Machine Learning with Python.pdf",
+        verifyUrl: "https://freecodecamp.org/certification/beriosarol/machine-learning-with-python-v7"
       },
       {
         issuer: "freeCodeCamp",
         name: "Python Developer",
         date: "Mars 2026 · ~300h",
         category: "freeCodeCamp",
-        fileUrl: "/certifications/Mes certifications freeCodeCamp/Python V9 Certification.pdf"
+        fileUrl: "/certifications/Mes certifications freeCodeCamp/Python V9 Certification.pdf",
+        verifyUrl: "https://freecodecamp.org/certification/beriosarol/python-v9"
       },
       {
         issuer: "freeCodeCamp",
         name: "Relational Database",
         date: "Déc 2025 · ~300h",
         category: "freeCodeCamp",
-        fileUrl: "/certifications/Mes certifications freeCodeCamp/Relational Database V9.pdf"
+        fileUrl: "/certifications/Mes certifications freeCodeCamp/Relational Database V9.pdf",
+        verifyUrl: "https://freecodecamp.org/certification/beriosarol/relational-databases-v9"
       },
       {
         issuer: "freeCodeCamp & Microsoft",
         name: "Foundational C# with Microsoft",
         date: "Sept 2025",
         category: "freeCodeCamp",
-        fileUrl: "/certifications/Mes certifications freeCodeCamp/Foundational C# with Microsoft.pdf"
+        fileUrl: "/certifications/Mes certifications freeCodeCamp/Foundational C# with Microsoft.pdf",
+        verifyUrl: "https://freecodecamp.org/certification/beriosarol/foundational-c-sharp-with-microsoft"
       },
       {
         issuer: "freeCodeCamp",
         name: "B1 English for Developers",
         date: "Janv 2026",
         category: "freeCodeCamp",
-        fileUrl: "/certifications/Mes certifications freeCodeCamp/B1 English for Developers.pdf"
+        fileUrl: "/certifications/Mes certifications freeCodeCamp/B1 English for Developers.pdf",
+        verifyUrl: "https://freecodecamp.org/certification/beriosarol/b1-english-for-developers"
       },
       {
         issuer: "Cisco Networking Academy",
         name: "JavaScript Essentials 1",
         date: "Avril 2026",
         category: "Cisco",
-        fileUrl: "/certifications/Mes certifications netacad/JavaScriptEssentials1Update20260418-31-fl5flw.pdf"
+        fileUrl: "/certifications/Mes certifications netacad/JavaScriptEssentials1Update20260418-31-fl5flw.pdf",
+        verifyUrl: "https://www.credly.com/badges/6e663a79-8273-4d45-8a9f-af0204229f2b"
       },
       {
         issuer: "Cisco & JS Institute",
@@ -520,6 +535,7 @@ export const portfolioDataEN = {
     },
     categories: [
       {
+        id: "frontend",
         title: "Frontend & Languages",
         icon: "</>",
         items: [
@@ -534,6 +550,7 @@ export const portfolioDataEN = {
         ]
       },
       {
+        id: "devops",
         title: "DevOps, Workflows & Security",
         icon: "⚙",
         items: [
@@ -546,6 +563,7 @@ export const portfolioDataEN = {
         ]
       },
       {
+        id: "databases",
         title: "Databases & Data",
         icon: "⛁",
         items: [
@@ -559,6 +577,7 @@ export const portfolioDataEN = {
         ]
       },
       {
+        id: "methodology",
         title: "Methodology & Soft Skills",
         icon: "◎",
         items: [
@@ -576,6 +595,7 @@ export const portfolioDataEN = {
     timeline: [
       {
         date: "Oct 2023 — June 2028",
+        id: "engineering-degree",
         title: "Computer Engineering Degree",
         place: "Higher Institute of Management and Entrepreneurship — Douala",
         desc: "Specialization in Artificial Intelligence · In progress",
@@ -584,6 +604,7 @@ export const portfolioDataEN = {
       },
       {
         date: "July — Sept 2026",
+        id: "bigdata-internship",
         title: "AI & Software Engineering Intern",
         place: "BIGDATA CENTER & AI SARLU — Beedi, Douala",
         desc: "Design and deployment of a secure Retrieval-Augmented Generation (RAG) system for CAMRAIL: React chat interface with streaming and citations, n8n workflows for ingestion and hybrid search (Qdrant + BM25), Docker Compose containerization (5 microservices), and Keycloak authentication.",
@@ -592,6 +613,7 @@ export const portfolioDataEN = {
       },
       {
         date: "July — Aug 2025",
+        id: "kaidou-internship",
         title: "Software Developer Intern",
         place: "Kaidou LAB SARL — Akwa, Douala",
         desc: "Autonomous development of an online web file explorer using Java, HTML, CSS, and JavaScript. Delivered to production.",
@@ -600,6 +622,7 @@ export const portfolioDataEN = {
       },
       {
         date: "2022 — 2023",
+        id: "baccalaureate-c",
         title: "Scientific Baccalaureate (Series C)",
         place: "Makepe High School — Douala",
         desc: "Honors (Mention Bien)",
@@ -608,6 +631,7 @@ export const portfolioDataEN = {
       },
       {
         date: "2021 — 2022",
+        id: "probatoire-c",
         title: "Probatoire C (Math & Physics)",
         place: "Makepe High School — Douala",
         desc: "High Honors (Mention Très Bien)",

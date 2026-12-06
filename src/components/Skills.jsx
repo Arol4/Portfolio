@@ -33,7 +33,7 @@ export function Skills({ skills }) {
           {/* Autres catégories */}
           {categories.map((cat, idx) => (
             <div
-              key={cat.title}
+              key={cat.id}
               className={`skill-block reveal reveal-delay-${(idx % 2) + 1}`}
             >
               <div className="skill-block-title">

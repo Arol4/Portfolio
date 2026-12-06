@@ -41,7 +41,7 @@ export const translations = {
       viewBtn: "Voir",
       verifyBtn: "Vérifier",
       viewCertTitle: "Voir le certificat :",
-      verifyCertTitle: "Vérifier l'authenticité officielle sur Skillshop",
+      verifyCertTitle: "Vérifier l’authenticité du certificat",
       categoryAll: "Tous",
       categoryTools: "Outils"
     },
@@ -111,7 +111,7 @@ export const translations = {
       viewBtn: "View",
       verifyBtn: "Verify",
       viewCertTitle: "View certificate:",
-      verifyCertTitle: "Verify official credential on Skillshop",
+      verifyCertTitle: "Verify the authenticity of this certificate",
       categoryAll: "All",
       categoryTools: "Tools"
     },

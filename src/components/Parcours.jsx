@@ -40,7 +40,7 @@ export function Parcours({ parcours }) {
         <div className="timeline">
           {timeline.map((entry, idx) => (
             <div
-              key={`${entry.title}-${idx}`}
+              key={entry.id}
               className={`timeline-entry ${entry.active ? 'active' : ''} reveal reveal-delay-${(idx % 4) + 1}`}
             >
               <div className="timeline-date">{entry.date}</div>
