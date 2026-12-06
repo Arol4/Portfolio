@@ -20,25 +20,15 @@ export function LanguageProvider({ children }) {
     if (meta) {
       document.title = meta.title
 
-      const metaDesc = document.querySelector('meta[name="description"]')
-      if (metaDesc) {
-        metaDesc.setAttribute('content', meta.description)
-      }
+      document.querySelectorAll('meta[property="og:title"], meta[name="twitter:title"]')
+        .forEach((tag) => tag.setAttribute('content', meta.title))
+      document.querySelectorAll('meta[name="description"], meta[property="og:description"], meta[name="twitter:description"]')
+        .forEach((tag) => tag.setAttribute('content', meta.description))
 
-      const ogTitle = document.querySelector('meta[property="og:title"]')
-      if (ogTitle) {
-        ogTitle.setAttribute('content', meta.title)
-      }
-
-      const ogDesc = document.querySelector('meta[property="og:description"]')
-      if (ogDesc) {
-        ogDesc.setAttribute('content', meta.description)
-      }
-
-      const ogLocale = document.querySelector('meta[property="og:locale"]')
-      if (ogLocale) {
-        ogLocale.setAttribute('content', language === 'en' ? 'en_US' : 'fr_FR')
-      }
+      document.querySelector('meta[property="og:locale"]')
+        ?.setAttribute('content', language === 'en' ? 'en_US' : 'fr_FR')
+      document.querySelector('meta[property="og:locale:alternate"]')
+        ?.setAttribute('content', language === 'en' ? 'fr_FR' : 'en_US')
     }
   }, [language])
 

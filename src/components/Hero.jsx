@@ -134,10 +134,12 @@ export function Hero({ personalInfo }) {
                   className="hero-profile-img"
                   loading="eager"
                 />
-                <div className="hero-image-badge">
-                  <span className="pulse" />
-                  <span>{title || (language === 'en' ? 'AI Engineer' : 'Ingénieur IA')}</span>
-                </div>
+                {title && (
+                  <div className="hero-image-badge">
+                    <span className="pulse" />
+                    <span>{title}</span>
+                  </div>
+                )}
               </div>
             </div>
           )}

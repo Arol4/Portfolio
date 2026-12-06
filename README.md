@@ -1,6 +1,6 @@
 # Portfolio — Berios Arol Djeufack Kafack (React + Vite)
 
-Portfolio moderne d'ingénieur en Intelligence Artificielle, converti en architecture modulaire **React** avec **Vite**.
+Portfolio de Berios Arol, élève-ingénieur de niveau 4 en génie informatique à l’IME de Douala-Bonamoussadi, sous la tutelle de l’ENSPD. Son objectif est de devenir ingénieur en intelligence artificielle. Le site utilise **React** et **Vite**.
 
 ## 🚀 Fonctionnalités
 

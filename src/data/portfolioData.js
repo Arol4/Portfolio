@@ -2,7 +2,7 @@ export const portfolioDataFR = {
   personalInfo: {
     name: "Berios Arol Djeufack Kafack",
     shortName: "B.A",
-    title: "Ingénieur IA",
+    title: "Élève-ingénieur",
     avatarUrl: "/images/profile.jpg",
     statusBadge: "Disponible pour opportunités",
     headline: {
@@ -12,7 +12,7 @@ export const portfolioDataFR = {
       part3: "problèmes réels."
     },
     heroDescription:
-      "Ingénieur IA basé à Douala — je conçois des systèmes RAG, des modèles de machine learning et des applications logicielles centrées utilisateur, du prototype au déploiement.",
+      "Je suis en quatrième année de génie informatique à l’IME de Douala-Bonamoussadi. Mon objectif est de devenir ingénieur en intelligence artificielle.",
     stats: [
       // Chiffre calculé à partir de la liste des certifications (plus rien à tenir à jour à la main)
       {
@@ -101,14 +101,14 @@ export const portfolioDataFR = {
 
   about: {
     paragraphs: [
-      "Jeune ingénieur en intelligence artificielle basé à Douala, je construis des solutions utiles et centrées utilisateur. Ma pensée algorithmique rigoureuse s'allie à une créativité technique pour concevoir des modèles et architectures logicielles complètes — du machine learning classique aux systèmes RAG et conteneurisés.",
+      "Je suis le cycle ingénieur de l’IME de Douala-Bonamoussadi, sous la tutelle académique de l’ENSPD. Pour me préparer au métier d’ingénieur en IA, je développe des applications et j’y intègre des modèles d’apprentissage automatique et des outils de recherche documentaire.",
       "Mes expériences de stage m'ont permis de concevoir en conditions réelles un système de Recherche Documentaire Augmentée (RAG) sécurisé pour CAMRAIL chez BIGDATA CENTER & AI (React, workflows n8n, recherche hybride Qdrant + BM25, Docker Compose, Keycloak), ainsi qu'une application de gestion de fichiers déployée en production chez Kaidou LAB.",
       "Certifié par Google (Google Analytics), freeCodeCamp (Python, Machine Learning), Microsoft et Cisco, j'ai cumulé plus de 900 heures de formation certifiée afin de délivrer des solutions d'intelligence artificielle performantes et sécurisées."
     ],
     details: [
       { label: "Localisation", value: "Douala, Cameroun" },
       { label: "Langues", value: "Français (natif), Anglais (B1)" },
-      { label: "Formation", value: "Ingénieur Informatique, spé. IA" },
+      { label: "Formation", value: "Génie informatique · Niveau 4 du cycle ingénieur" },
       { label: "Statut", value: "Disponible pour stage / alternance" }
     ]
   },
@@ -190,11 +190,11 @@ export const portfolioDataFR = {
   parcours: {
     timeline: [
       {
-        date: "Oct 2023 — Juin 2028",
+        date: "Oct. 2023 – juin 2028 (fin prévue)",
         id: "engineering-degree",
-        title: "Ingénieur en Informatique",
-        place: "Institut Supérieur de Management et d'Entrepreneuriat — Douala",
-        desc: "Spécialisation Intelligence Artificielle · En cours",
+        title: "Cycle ingénieur en génie informatique",
+        place: "IME de Douala-Bonamoussadi",
+        desc: "Actuellement au niveau 4. Le cycle se déroule sous la tutelle académique de l’ENSPD.",
         badge: "En cours",
         active: true
       },
@@ -406,7 +406,7 @@ export const portfolioDataEN = {
   personalInfo: {
     name: "Berios Arol Djeufack Kafack",
     shortName: "B.A",
-    title: "AI Engineer",
+    title: "Engineering student",
     avatarUrl: "/images/profile.jpg",
     statusBadge: "Available for opportunities",
     headline: {
@@ -416,7 +416,7 @@ export const portfolioDataEN = {
       part3: "real-world problems."
     },
     heroDescription:
-      "AI Engineer based in Douala — I design RAG systems, machine learning models, and user-centric software applications, from prototype to production deployment.",
+      "I’m a fourth-year computer engineering student at IME in Bonamoussadi, Douala. My goal is to become an AI engineer.",
     stats: [
       // Number computed from the certifications list (nothing to keep in sync by hand)
       {
@@ -505,14 +505,14 @@ export const portfolioDataEN = {
 
   about: {
     paragraphs: [
-      "Young artificial intelligence engineer based in Douala, I build impactful, user-centered solutions. My rigorous algorithmic mindset pairs with technical creativity to engineer comprehensive software architectures and AI models — from classic machine learning to containerized RAG systems.",
+      "I study computer engineering at IME in Bonamoussadi, Douala, in a program overseen by ENSPD. To prepare for a career in AI engineering, I build applications that use machine learning models and tools for searching documents.",
       "Through my internship experiences, I designed a production-ready, secure Retrieval-Augmented Generation (RAG) platform for CAMRAIL at BIGDATA CENTER & AI (React, n8n workflows, Qdrant + BM25 hybrid search, Docker Compose, Keycloak), along with a remote file management app shipped to production at Kaidou LAB.",
       "Certified by Google (Google Analytics), freeCodeCamp (Python, Machine Learning), Microsoft, and Cisco, I have accumulated over 900 hours of certified coursework to deliver high-performance, secure artificial intelligence solutions."
     ],
     details: [
       { label: "Location", value: "Douala, Cameroon" },
       { label: "Languages", value: "French (Native), English (B1)" },
-      { label: "Education", value: "Computer Engineering, AI Major" },
+      { label: "Education", value: "Computer engineering · Year 4" },
       { label: "Status", value: "Available for internship / apprenticeship" }
     ]
   },
@@ -594,11 +594,11 @@ export const portfolioDataEN = {
   parcours: {
     timeline: [
       {
-        date: "Oct 2023 — June 2028",
+        date: "Oct 2023 – Jun 2028 (expected)",
         id: "engineering-degree",
-        title: "Computer Engineering Degree",
-        place: "Higher Institute of Management and Entrepreneurship — Douala",
-        desc: "Specialization in Artificial Intelligence · In progress",
+        title: "Computer engineering program",
+        place: "IME, Bonamoussadi, Douala",
+        desc: "Currently in Year 4. ENSPD oversees the academic program.",
         badge: "In progress",
         active: true
       },

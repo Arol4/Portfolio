@@ -64,9 +64,9 @@ export const translations = {
       switchToFr: "Passer en français"
     },
     meta: {
-      title: "Berios Arol · Ingénieur IA",
+      title: "Berios Arol · Élève-ingénieur en génie informatique",
       description:
-        "Ingénieur en Intelligence Artificielle basé à Douala. Je conçois des systèmes RAG, des modèles de machine learning et des applications centrées utilisateur."
+        "En 4e année de génie informatique à l’IME de Douala-Bonamoussadi, je développe des applications et des systèmes RAG. Mon objectif est de devenir ingénieur en IA."
     }
   },
   en: {
@@ -134,9 +134,9 @@ export const translations = {
       switchToFr: "Passer en français"
     },
     meta: {
-      title: "Berios Arol · AI Engineer",
+      title: "Berios Arol · Computer Engineering Student",
       description:
-        "Artificial Intelligence Engineer based in Douala. I design machine learning models, RAG systems, and user-centered software applications."
+        "I’m a fourth-year computer engineering student at IME in Bonamoussadi, Douala. I build applications and RAG systems, and my goal is to become an AI engineer."
     }
   }
 }
